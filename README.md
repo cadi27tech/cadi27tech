@@ -170,3 +170,11 @@ Top Rated on Upwork with 100% Job Success: 22 contracts, 12 of 12 rated contract
 **[adriancapraru.com](https://adriancapraru.com)** &nbsp;/&nbsp; [CV (PDF)](https://adriancapraru.com/cv.pdf) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/adriancapraru27) &nbsp;/&nbsp; [Upwork](https://www.upwork.com/freelancers/cadrian)
 
 <sub>Every drawing on this page is generated with [blueprint-svg](https://github.com/cadi27tech/blueprint-svg). Every figure is sourced on the linked case study.</sub>
+
+## Book a Free 30-Min Technical Pre-Audit
+
+Direct EU B2B AI and finance automation (EU SRL / VAT, EET) - zero agency markup. Bring one manual process eating your team's hours and get an honest automate vs. do not automate verdict plus rough payback math.
+
+- **Book free 30-min Pre-Audit:** https://cal.com/adriancapraru/pre-audit
+- **Partner model (MSPs, accounting firms, agencies):** https://adriancapraru.com/partners
+- **Direct email:** hello@adriancapraru.com
