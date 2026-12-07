@@ -14,7 +14,7 @@
 Free AI systems community and Vault at **[sourceincluded.com](https://sourceincluded.com)**: 8 production AI systems with full source code, real running costs, setup guides, and 119 step-by-step lessons on Skool.
 
 - **[business-scanner](https://github.com/cadi27tech/business-scanner)**: 117-check local business website audit across 18 modules (speed, SEO, reviews, AI visibility, email deliverability, privacy)
-- **[eu-finance-n8n-templates](https://github.com/cadi27tech/eu-finance-n8n-templates)**: 8 audited EU finance-ops & AI n8n workflows (VIES VAT validator + Xero draft guard, idempotent webhook guard, HubSpot-to-Xero signed approval gate)
+- **[eu-finance-n8n-templates](https://github.com/cadi27tech/eu-finance-n8n-templates)**: 12 audited EU finance-ops & AI n8n workflows (VIES VAT validator + Xero draft guard, idempotent webhook guard, HubSpot-to-Xero signed approval gate)
 - **[claude-code-setup](https://github.com/cadi27tech/claude-code-setup)**: production rules, guardrail hooks, memory system, and approval gates used across 40+ Claude Code projects
 - **All 8 systems + live Gap Radar + personal 30-day plan**: free inside the Vault at **[sourceincluded.com](https://sourceincluded.com)**
 
